@@ -1,4 +1,5 @@
 # 🛒 Supermart Grocery Sales Dashboard – Excel
+**Student:** [Roshan]  |  **Tool used:** [Excel]
 
 ## 📌 Project Overview
 This project presents an interactive **Supermart Grocery Sales Dashboard** built using Microsoft Excel. It analyzes grocery sales, profit, product categories, regional performance, yearly sales trends, and the relationship between discount and profit.
